@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-08-29T10:16:28.970699",
+  "signals": {
+    "nifty50": {
+      "signal_strength": 0.5454708484661233,
+      "confidence": 0.43664265586523854,
+      "tweet_count": 170,
+      "avg_sentiment": 0.11546388665747276,
+      "total_engagement": 16577,
+      "direction": "NEUTRAL"
+    },
+    "sensex": {
+      "signal_strength": 0.48833670368515814,
+      "confidence": 0.4140997693997589,
+      "tweet_count": 180,
+      "avg_sentiment": 0.014854220893940126,
+      "total_engagement": 17780,
+      "direction": "NEUTRAL"
+    },
+    "intraday": {
+      "signal_strength": 0.5127866864423797,
+      "confidence": 0.4259886936977797,
+      "tweet_count": 150,
+      "avg_sentiment": 0.04661169684919917,
+      "total_engagement": 15241,
+      "direction": "NEUTRAL"
+    },
+    "banknifty": {
+      "signal_strength": 0.4955134233270344,
+      "confidence": 0.4204023344625437,
+      "tweet_count": 167,
+      "avg_sentiment": -0.011170908044624268,
+      "total_engagement": 16745,
+      "direction": "NEUTRAL"
+    }
+  },
+  "summary": {
+    "total_tweets": 667,
+    "avg_sentiment": 0.04112268872055054,
+    "active_assets": 4
+  }
+}

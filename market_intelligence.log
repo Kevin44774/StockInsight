@@ -1,0 +1,20 @@
+2025-08-29 10:16:28,591 - __main__ - INFO - Market Intelligence System initialized successfully
+2025-08-29 10:16:28,592 - __main__ - INFO - Starting Market Intelligence Analysis Pipeline...
+2025-08-29 10:16:28,592 - __main__ - INFO - Starting data collection for 2000 tweets across 4 hashtags...
+2025-08-29 10:16:28,595 - __main__ - INFO - Generated 170 synthetic tweets for #nifty50
+2025-08-29 10:16:28,595 - __main__ - INFO - Collected 170 tweets for #nifty50
+2025-08-29 10:16:28,597 - __main__ - INFO - Generated 180 synthetic tweets for #sensex
+2025-08-29 10:16:28,598 - __main__ - INFO - Collected 180 tweets for #sensex
+2025-08-29 10:16:28,601 - __main__ - INFO - Generated 150 synthetic tweets for #intraday
+2025-08-29 10:16:28,601 - __main__ - INFO - Collected 150 tweets for #intraday
+2025-08-29 10:16:28,605 - __main__ - INFO - Generated 167 synthetic tweets for #banknifty
+2025-08-29 10:16:28,605 - __main__ - INFO - Collected 167 tweets for #banknifty
+2025-08-29 10:16:28,613 - __main__ - INFO - Total tweets collected: 667
+2025-08-29 10:16:28,614 - __main__ - INFO - Analyzing sentiment for 667 tweets...
+2025-08-29 10:16:28,886 - __main__ - INFO - Extracted feature matrix of shape: (667, 27)
+2025-08-29 10:16:28,902 - __main__ - INFO - Generated signals for 4 assets
+2025-08-29 10:16:28,969 - __main__ - INFO - Saved 667 tweets to market_data/tweets_20250829_101628.parquet
+2025-08-29 10:16:28,971 - __main__ - INFO - Results saved to market_data
+2025-08-29 10:16:33,176 - __main__ - INFO - Dashboard saved to visualizations/market_intelligence_dashboard.png
+2025-08-29 17:37:48,894 - __main__ - INFO - Market Intelligence System initialized
+2025-08-29 17:37:48,895 - __main__ - INFO - Starting data collection for 2000 tweets...
